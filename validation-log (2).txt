@@ -1,0 +1,3 @@
+T01 Normal input: PASS - 24 records accepted; SAMPLE-0001 unit = V
+T02 Empty input: PASS - rejected as expected (Input contains no data records)
+T03 Unsupported sensor: PASS - rejected as expected (Unsupported sensor: humidity)
